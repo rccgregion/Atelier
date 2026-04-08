@@ -1,0 +1,8 @@
+{
+  "name": "Atelier Nova | Fashion Engineering (mobile responsiveness)",
+  "description": "making this app mobile friendly 15/01/2026",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
